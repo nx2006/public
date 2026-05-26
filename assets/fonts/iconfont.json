@@ -1,0 +1,16 @@
+{
+  "id": "5155080",
+  "name": "no name",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "749835",
+      "name": "iconfont-gongyichongwu",
+      "font_class": "iconfontgongyichongwu",
+      "unicode": "e649",
+      "unicode_decimal": 58953
+    }
+  ]
+}
